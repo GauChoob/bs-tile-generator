@@ -707,28 +707,28 @@
     },
     {
         "name": "Judge\nStreet",
-        "color": "#385652",
+        "color": "#314A4A",
         "entities": [],
         "entity_colors": [],
-        "coordinates": [464.75, 52.5]
+        "coordinates": [464.75, 56]
     },
     {
         "name": "Administrators'\nOffice",
         "color": "#524236",
         "entities": [],
         "entity_colors": [],
-        "coordinates": [474, 46.25]
+        "coordinates": [474, 47.25]
     },
     {
         "name": "Administrators'\nStudy",
         "color": "#4A463A",
         "entities": [],
         "entity_colors": [],
-        "coordinates": [485, 46.75]
+        "coordinates": [485, 47.75]
     },
     {
         "name": "Market\nPassage",
-        "color": "#324F49",
+        "color": "#3A5A52",
         "entities": [],
         "entity_colors": [],
         "coordinates": [460.5, 41.5]

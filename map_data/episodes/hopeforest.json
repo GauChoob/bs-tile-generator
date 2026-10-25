@@ -719,7 +719,7 @@
         "color": "#869654",
         "entities": [
             "Shop;Davis's Chameleon Seeds",
-            "Clipboard;Botanist's Bounty Board",
+            "Clipboard;Botanist Bounties",
             "Woodcutter;Ash"
         ],
         "entity_colors": [
@@ -782,12 +782,14 @@
         "name": "Gwen's Lumber",
         "color": "#80725c",
         "entities": [
-            "Shop;Gwen's Lumber"
+            "Shop;Gwen's Lumber",
+            "Clipboard;Woodcutter Bounties"
         ],
         "entity_colors": [
+            "woodcutter",
             "woodcutter"
         ],
-        "coordinates": [125, 118.75]
+        "coordinates": [124.5, 118.5]
     },
     {
         "name": "Timberwell\nSide Road",
