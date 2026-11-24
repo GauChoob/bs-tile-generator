@@ -734,6 +734,20 @@
         "coordinates": [460.5, 41.5]
     },
     {
+        "name": "Hammerstrike\nLobby",
+        "color": "#4A583E",
+        "entities": [],
+        "entity_colors": [],
+        "coordinates": [467, 32]
+    },
+    {
+        "name": "Hammerstrike\nHall",
+        "color": "#7E7C76",
+        "entities": [],
+        "entity_colors": [],
+        "coordinates": [467, 14]
+    },
+    {
         "name": "Market Chambers",
         "color": "#4a463a",
         "entities": [

@@ -758,10 +758,12 @@
             "Carpenter;Passive;Seating Assembly Station",
             "Carpenter;Passive;Storage Assembly Station",
             "Carpenter;Passive;Workbench",
-            "Shop;Timber Merchant"
+            "Shop;Timber Merchant",
+            "Clipboard;Carpenter Bounties"
         ],
         "entity_colors": [
             "woodcutter",
+            "carpenter",
             "carpenter",
             "carpenter",
             "carpenter",
