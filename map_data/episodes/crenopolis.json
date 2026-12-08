@@ -738,14 +738,14 @@
         "color": "#4A583E",
         "entities": [],
         "entity_colors": [],
-        "coordinates": [467, 32]
+        "coordinates": [467, 31.5]
     },
     {
         "name": "Hammerstrike\nHall",
         "color": "#7E7C76",
         "entities": [],
         "entity_colors": [],
-        "coordinates": [467, 14]
+        "coordinates": [467, 13]
     },
     {
         "name": "Market Chambers",
